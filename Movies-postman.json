@@ -1,0 +1,150 @@
+{
+  "info": {
+    "_postman_id": "4654a291-a535-4511-9d45-eb39600fc5c7",
+    "name": "Movies",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51940679",
+    "_collection_link": "https://go.postman.co/collection/51940679-4654a291-a535-4511-9d45-eb39600fc5c7?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Game of Thrones",
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://www.omdbapi.com/?t=Game%20of%20Thrones&apikey=fa696491&season=1&episode=1&r=xml&plot=full",
+          "protocol": "https",
+          "host": [
+            "www",
+            "omdbapi",
+            "com"
+          ],
+          "path": [
+            ""
+          ],
+          "query": [
+            {
+              "key": "t",
+              "value": "Game%20of%20Thrones"
+            },
+            {
+              "key": "apikey",
+              "value": "fa696491"
+            },
+            {
+              "key": "season",
+              "value": "1"
+            },
+            {
+              "key": "episode",
+              "value": "1"
+            },
+            {
+              "key": "r",
+              "value": "xml",
+              "type": "text"
+            },
+            {
+              "key": "plot",
+              "value": "full",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Batman vs Superman",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://www.omdbapi.com/?s=Batman%20v%20superman&apikey=fa696491&type=movie&plot=short&r=json",
+          "protocol": "https",
+          "host": [
+            "www",
+            "omdbapi",
+            "com"
+          ],
+          "path": [
+            ""
+          ],
+          "query": [
+            {
+              "key": "s",
+              "value": "Batman%20v%20superman"
+            },
+            {
+              "key": "apikey",
+              "value": "fa696491"
+            },
+            {
+              "key": "type",
+              "value": "movie"
+            },
+            {
+              "key": "plot",
+              "value": "short"
+            },
+            {
+              "key": "r",
+              "value": "json"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Guardians of the Galaxy",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://www.omdbapi.com/?s=Guardians%20of%20the%20Galaxy%20Vol.3&apikey=fa696491&type=movie&y=2023&plot=full&r=json",
+          "protocol": "https",
+          "host": [
+            "www",
+            "omdbapi",
+            "com"
+          ],
+          "path": [
+            ""
+          ],
+          "query": [
+            {
+              "key": "s",
+              "value": "Guardians%20of%20the%20Galaxy%20Vol.3"
+            },
+            {
+              "key": "apikey",
+              "value": "fa696491"
+            },
+            {
+              "key": "type",
+              "value": "movie"
+            },
+            {
+              "key": "y",
+              "value": "2023"
+            },
+            {
+              "key": "plot",
+              "value": "full"
+            },
+            {
+              "key": "r",
+              "value": "json"
+            }
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
